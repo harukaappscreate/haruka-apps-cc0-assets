@@ -15,4 +15,4 @@ CC0 1.0 Universal（パブリックドメイン）。
 
 CC0 1.0 Universal (public domain). Use them freely in personal and commercial projects, modify and redistribute them. No credit required, though a mention is always welcome.
 
-詳しくは [LICENSE](LICENSE) を見てください。 / See [LICENSE](LICENSE).
+詳しくは [LICENSE.txt](LICENSE.txt) を見てください。 / See [LICENSE.txt](LICENSE.txt).
